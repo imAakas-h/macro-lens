@@ -1,4 +1,4 @@
-# MACRO·LENS 📊
+# MACRO·LENS 
 
 > Interactive global GDP economic dashboard — 25 years of World Bank data, AI-powered analysis, and algorithmic shock detection.
 
@@ -10,33 +10,33 @@
 
 ## Features
 
-### 📈 Trend Explorer
+### Trend Explorer
 Select up to 8 countries and compare nominal GDP or YoY growth rates from 2000–2024, with a **5-year Holt exponential smoothing forecast** extending to 2029. Includes a color-coded **regime heatmap** (High Growth / Growth / Stagnation / Contraction) for every year.
 
-### 🌍 Cross-Country Compare
+###  Cross-Country Compare
 Rank any year's GDP across all countries, filter by continent, and view full growth regime breakdowns side by side.
 
 ### 🗺 Continents
 Stacked area chart showing global GDP composition by continent over 25 years. Includes share-of-global-GDP breakdowns for 2000, 2010, 2020, and 2024.
 
-### ⚡ Shock Analysis
+###  Shock Analysis
 Resilience matrix showing GDP growth at key crisis years — GFC (2008–2010) and COVID (2020–2022) — plus 5-year forecast outlook per country.
 
-### 🧬 Economic DNA Fingerprint
+###  Economic DNA Fingerprint
 Every country scored across **6 algorithmic dimensions** derived purely from GDP data:
-- ⚡ **Growth Power** — average annual growth rate
-- 🛡 **Stability** — inverse of growth volatility
-- 💪 **Shock Resistance** — % of years with positive growth
-- 🚀 **Recovery Speed** — rebound magnitude after contractions
-- 📈 **Momentum** — recent vs. early growth acceleration
-- 🎯 **Consistency** — % of years near the country's own average
+-  **Growth Power** — average annual growth rate
+-  **Stability** — inverse of growth volatility
+-  **Shock Resistance** — % of years with positive growth
+-  **Recovery Speed** — rebound magnitude after contractions
+-  **Momentum** — recent vs. early growth acceleration
+-  **Consistency** — % of years near the country's own average
 
 Includes a full global leaderboard and side-by-side country comparison.
 
-### ⚡ Auto Shock Detection
+###  Auto Shock Detection
 Algorithmic engine that **scans all countries across all years** without hardcoded crisis dates. Automatically surfaces GFC 2009 and COVID 2020 as peak shock years. Configurable sensitivity threshold, severity ratings (Mild / Moderate / Severe), and recovery tracking.
 
-### 🤖 AI Brief
+###  AI Brief
 Select any country and generate a **Claude-powered 3-paragraph macroeconomic brief** covering growth trajectory, shock resilience, and forward outlook — grounded in real GDP data.
 
 ---
@@ -92,7 +92,7 @@ The **AI Brief** tab calls the Anthropic API directly from the browser. To use i
 2. If you're running this via **Claude.ai artifacts**, the API key is handled automatically
 3. For standalone deployment, you'll need to set up a **backend proxy** to avoid exposing your API key in the browser
 
-> ⚠️ Do not embed your Anthropic API key directly in client-side code for production deployments. Use a server-side proxy or edge function instead.
+>  Do not embed your Anthropic API key directly in client-side code for production deployments. Use a server-side proxy or edge function instead.
 
 ### Example backend proxy (Node.js / Express)
 
